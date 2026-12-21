@@ -96,10 +96,15 @@ this folder as-is (no build command, no output directory to configure).
 
 
 ## 🌐 Live
+- GitHub: https://github.com/Thach-Thao-Duyen
 - GitHub Pages: https://thach-thao-media.github.io/profile-site/
 - Netlify: https://thach-thao-media.netlify.app
 - Cloudflare Pages: https://thach-thao-media.pages.dev
-
-
-
-
+- DEV.to: https://dev.to/thach-thao-duyen
+- Stack Overflow: https://stackoverflow.com/users/33390157/th%e1%ba%a1ch-th%e1%ba%a3o
+- CodePen: https://codepen.io/Thach-Thao-Duyen
+- freeCodeCamp: https://www.freecodecamp.org/thach-thao-duyen
+- CodeSandbox: https://codesandbox.io/u/thach-thao-duyen
+- Reddit: https://www.reddit.com/user/thach-thao-duyen/
+- Medium: https://medium.com/@thach-thao-duyen
+- X: https://x.com/thaothaoduyen
