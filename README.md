@@ -91,7 +91,7 @@ this folder as-is (no build command, no output directory to configure).
 
 ## Contact
 
-- Email: thach.thao@muse.ai
+- Email: thach.thao [at] muse [dot] ai
 - GitHub: https://github.com/thach-thao-media
 
 
