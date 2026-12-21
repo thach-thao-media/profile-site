@@ -93,3 +93,13 @@ this folder as-is (no build command, no output directory to configure).
 
 - Email: thach.thao@muse.ai
 - GitHub: https://github.com/thach-thao-media
+
+
+## 🌐 Live
+- GitHub Pages: https://thach-thao-media.github.io/profile-site/
+- Netlify: https://thach-thao-media.netlify.app
+- Cloudflare Pages: https://thach-thao-media.pages.dev
+
+
+
+
